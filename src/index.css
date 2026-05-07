@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0a0c;
+  --text: #f0ede8;
+  --muted: rgba(240, 237, 232, 0.45);
+  --accent: #d97706;
+  --accent2: #b45309;
+  --border: rgba(240, 237, 232, 0.1);
+  --surface: rgba(255, 255, 255, 0.06);
+  --font: ui-sans-serif, system-ui, -apple-system, "SF Pro SC", "PingFang SC", Arial, sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  overflow: hidden;
+}
